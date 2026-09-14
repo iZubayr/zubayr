@@ -17,7 +17,7 @@ function Hero() {
                 </p>
                 <a className="sayHi text-xl max-sm:text-base border border-gray-500 rounded-[10px] px-7 py-3.5" href="#contact">Say Hiii <span>!</span></a>
             </div>
-            <div className="fixed z-10 bottom-2.5 right-1/2 transform translate-x-1/2 w-15 h-15 backdrop-blur-xs flex justify-center rounded-full cursor-pointer">
+            <div className="hidden fixed z-10 bottom-2.5 right-1/2 transform translate-x-1/2 w-15 h-15 backdrop-blur-xs flex justify-center rounded-full cursor-pointer">
                 <i className="lni lni-arrow-downward mt-3.5 text-4xl"></i>
             </div>
             <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 left-1/2 -z-10 h-72 w-[140%] -translate-x-1/2 rounded-[50%] bg-white/10 blur-[86px]"/>

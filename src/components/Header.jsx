@@ -5,7 +5,7 @@ function Header() {
       <nav className="mx-auto w-full max-w-7xl px-5">
         <div className="flex justify-between items-center">
           <div className="nav">
-            <a className="text-2xl font-extrabold font-display" href="#">Zubayr<span className="text-primary">.me</span></a>
+            <a className="text-2xl font-extrabold font-display" href="#">Zubayr<span className="text-primary">.dev</span></a>
           </div>
           <div className="flex items-center gap-8">
             <ul className="flex gap-4 items-center justify-between links">
@@ -25,7 +25,7 @@ function Header() {
                 </a>
               </li>
             </ul>
-            <button className="flex flex-col justify-between items-center w-8 h-6 hamburger">
+            <button className="hidden flex flex-col justify-between items-center w-8 h-6 hamburger">
               <span></span>
               <span></span>
               <span></span>

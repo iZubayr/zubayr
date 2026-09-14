@@ -89,7 +89,7 @@ function Contact() {
           </label>
 
           <button
-            className="mt-2 w-full rounded-[10px] border border-white/20 px-7 py-4 font-mono text-base leading-5 text-slate-100 outline-none transition-colors duration-300 hover:border-white focus:border-white disabled:cursor-not-allowed disabled:opacity-50"
+            className="mt-2 w-full cursor-pointer rounded-[10px] border border-white/20 px-7 py-4 font-mono text-base leading-5 text-slate-100 outline-none transition-colors duration-300 hover:border-white focus:border-white disabled:cursor-not-allowed disabled:opacity-50"
             type="submit"
             disabled={status === "sending"}
           >

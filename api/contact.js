@@ -55,6 +55,5 @@ export default async function handler(request, response) {
     console.error("Resend error:", error);
     return response.status(502).json({ error: "Message could not be sent" });
   }
-
   return response.status(200).json({ ok: true });
 }
