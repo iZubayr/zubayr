@@ -25,7 +25,7 @@ function Header() {
                 </a>
               </li>
             </ul>
-            <button className="hidden flex flex-col justify-between items-center w-8 h-6 hamburger">
+            <button className="hidden flex-col justify-between items-center w-8 h-6 hamburger">
               <span></span>
               <span></span>
               <span></span>

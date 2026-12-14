@@ -10,14 +10,14 @@ function Hero() {
                     {data.job}
                 </h2>
                 <p className="text-xl max-sm:text-base tracking-widest leading-9 text-center mb-14 mx-auto max-w-160">
-                    I specialize in developing sleek and functional
-                    online solutions. From polished user interfaces 
-                    to robust back-end systems, I bring ideas to 
-                    life in the digital realm.
+                    I build web interfaces with React and APIs with Node.js.
                 </p>
-                <a className="sayHi text-xl max-sm:text-base border border-gray-500 rounded-[10px] px-7 py-3.5" href="#contact">Say Hiii <span>!</span></a>
+                <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+                    <a className="inline-flex whitespace-nowrap text-xl max-sm:text-base border border-gray-500 rounded-[10px] px-7 py-3.5" href="#projects">View Projects</a>
+                    <a className="inline-flex whitespace-nowrap text-xl max-sm:text-base border border-gray-500 rounded-[10px] px-7 py-3.5" href="#contact">Get in touch</a>
+                </div>
             </div>
-            <div className="hidden fixed z-10 bottom-2.5 right-1/2 transform translate-x-1/2 w-15 h-15 backdrop-blur-xs flex justify-center rounded-full cursor-pointer">
+            <div className="hidden fixed z-10 bottom-2.5 right-1/2 transform translate-x-1/2 w-15 h-15 backdrop-blur-xs justify-center rounded-full cursor-pointer">
                 <i className="lni lni-arrow-downward mt-3.5 text-4xl"></i>
             </div>
             <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 left-1/2 -z-10 h-72 w-[140%] -translate-x-1/2 rounded-[50%] bg-white/10 blur-[86px]"/>

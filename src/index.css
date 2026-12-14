@@ -166,18 +166,6 @@
       z-index: -1;
     }
   }
-  .sayHi {
-    transition: all 0.25s ease;
-    &:hover {
-      border-color: #fff !important;
-    }
-    span {
-      display: inline-block;
-      transform: scale(1.2);
-      animation: hi 4.5s ease-in 2s infinite;
-      font-weight: 900;
-    }
-  }
   @keyframes hi {
     0% {
       transform: rotate(0) scale(1.2);

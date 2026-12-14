@@ -6,15 +6,11 @@ function About() {
           <div className="col-span-5 max-lg:col-span-4 max-md:col-span-1 max-md:order-2">
             <h2 className="section-name ">About</h2>
             <p className="text-base font-mono leading-8 tracking-wider mb-8 text-start">
-              I am a software engineer with over a 5 years of experience. There
-              are few things which I take seriously: keeping the project
-              codebase clean & easy to maintain, productivity and time schedules
-              so I was almost never late for work. I never stop learning and
-              discovering new things especially in this programming world. Btw,
-              I really love my neovim editor. Needless to say I like going out
-              hiking with friends and spending time in nature.
+             I’m studying full-stack development at Najot Ta’lim in Tashkent. 
+             I’m looking for an internship where I can contribute to a real project and learn from a team. 
+             When I use AI, I define the task, review the code and design, and deploy the result.
             </p>
-            <a className="down_btn" href="/Ilhomjon_Shahobiddinov.pdf" target="_blank" download="Resume_Ilhomjon.pdf">
+            <a className="down_btn" href="/Ilhomjon_Shahobiddinov_CV.pdf" target="_blank" download="Ilhomjon_Shahobiddinov_CV.pdf">
               Download CV
               <i className="lni lni-download-1 mt-1 text-xl"></i>
             </a>
@@ -29,17 +25,17 @@ function About() {
             <div className="w-40">
               <h4 className="text-lg mb-2">Frontend</h4>
               <ol className="flex flex-col gap-1.5 pl-5">
-                <li className="list-disc text-slate-300">Html5</li>
-                <li className="list-disc text-slate-300">Css3</li>
-                <li className="list-disc text-slate-300">Tailwindcss</li>
-                <li className="list-disc text-slate-300">React JS</li>
-                <li className="list-disc text-slate-300">Next JS</li>
+                <li className="list-disc text-slate-300">HTML</li>
+                <li className="list-disc text-slate-300">CSS</li>
+                <li className="list-disc text-slate-300">Tailwind CSS</li>
+                <li className="list-disc text-slate-300">React</li>
               </ol>
             </div>
             <div className="w-40">
               <h4 className="text-lg mb-2">Backend</h4>
               <ol className="flex flex-col gap-1.5 pl-5">
-                <li className="list-disc text-slate-300">Node JS</li>
+                <li className="list-disc text-slate-300">Node.js</li>
+                <li className="list-disc text-slate-300">Express</li>
                 <li className="list-disc text-slate-300">PostgreSQL</li>
               </ol>
             </div>
